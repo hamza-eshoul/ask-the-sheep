@@ -1,0 +1,21 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    App\:
+        resource: '../src/'
+
+    App\Ai\GroqConfig:
+        arguments:
+            $apiKey: '%env(GROQ_API_KEY)%'
+            $url: 'https://api.groq.com/openai/v1/chat/completions'
+            $model: 'openai/gpt-oss-20b'
+            $reasoningEffort: low
+            $maxCompletionTokens: 600
+            $timeoutSeconds: 8
+
+    App\Matching\Config\MatchingConfig:
+        arguments:
+            $maxMatches: 3
+            $maxReasonLength: 160

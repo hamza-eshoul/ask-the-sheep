@@ -1,0 +1,11 @@
+.claude
+.git
+**/.DS_Store
+**/.env.*
+**/node_modules
+frontend/dist
+backend/.php-cs-fixer.cache
+backend/.phpunit.cache
+backend/tests
+backend/var
+backend/vendor

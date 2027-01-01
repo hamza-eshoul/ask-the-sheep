@@ -1,0 +1,14 @@
+framework:
+    rate_limiter:
+        visitor:
+            policy: sliding_window
+            limit: 15
+            interval: 1 hour
+        daily:
+            policy: sliding_window
+            limit: 80
+            interval: 1 day
+
+when@test:
+    framework:
+        test: true
