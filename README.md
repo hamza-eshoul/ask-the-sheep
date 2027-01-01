@@ -2,7 +2,7 @@
 
 Describe what you need in your own words, and the sheep runs to the service that fits.
 
-**Try it live: [ask-the-sheep.hamzaeshoul.com](https://ask-the-sheep.hamzaeshoul.com)**
+**Try it live: [ask-the-sheep.hamzaeshoul.com](https://ask-the-sheep.hamzaeshoul.com)** or [watch the 36-second video](https://ask-the-sheep.hamzaeshoul.com/demo.mp4).
 
 An advisory firm can offer fifteen services with names like "Issuance" or "Fiduciary Management". A new client knows their problem, not the name of the service. This small app connects the two.
 
